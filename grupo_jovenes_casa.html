@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupo de Jóvenes - Casa</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .header h1 {
+            color: #4a5568;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .info-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+            transform: translateY(0);
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .info-card h2 {
+            color: #4a5568;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon {
+            font-size: 1.2em;
+        }
+
+        .schedule {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .schedule h2 {
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 1.8em;
+        }
+
+        .schedule-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+            margin: 8px 0;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+            transition: all 0.3s ease;
+        }
+
+        .schedule-item:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateX(5px);
+        }
+
+        .time {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .activity {
+            font-size: 1em;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .highlight h3 {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .food-emoji {
+            font-size: 2em;
+            margin: 0 5px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .details-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .schedule-item {
+                flex-direction: column;
+                text-align: center;
+                gap: 5px;
+            }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header pulse">
+            <h1>🏠 Grupo de Jóvenes</h1>
+            <p>Un espacio para crecer juntos en fe y amistad</p>
+            <div style="font-size: 1.3em; margin-top: 15px;">
+                <strong>📅 Jueves 8:00 PM</strong>
+            </div>
+        </div>
+
+        <div class="schedule">
+            <h2>📋 Programa de la Noche</h2>
+            <div class="schedule-item">
+                <span class="time">8:00 - 8:05 PM</span>
+                <span class="activity">🙏 Oración de Apertura</span>
+            </div>
+            <div class="schedule-item">
+                <span class="time">8:05 - 8:20 PM</span>
+                <span class="activity">🎵 Tiempo de Alabanza</span>
+            </div>
+            <div class="schedule-item">
+                <span class="time">8:20 - 8:35 PM</span>
+                <span class="activity">🎯 Actividad Grupal</span>
+            </div>
+            <div class="schedule-item">
+                <span class="time">8:35 - 9:05 PM</span>
+                <span class="activity">💭 Reflexión & Enseñanza</span>
+            </div>
+            <div class="schedule-item">
+                <span class="time">9:05 - 9:15 PM</span>
+                <span class="activity">💬 Testimonios</span>
+            </div>
+            <div class="schedule-item">
+                <span class="time">9:15 - 9:45 PM</span>
+                <span class="activity">🍕 Refacción & Convivio</span>
+            </div>
+        </div>
+
+        <div class="highlight">
+            <h3>¡Refacción todas las semanas!</h3>
+            <div>
+                <span class="food-emoji">🍕</span>
+                <span class="food-emoji">🌮</span>
+                <span class="food-emoji">🥤</span>
+                <span class="food-emoji">🍪</span>
+            </div>
+            <p>Porque la mejor comunión también pasa por compartir una buena comida 😊</p>
+        </div>
+
+        <div class="details-grid">
+            <div class="info-card">
+                <h2><span class="icon">🎯</span>¿De qué se trata?</h2>
+                <p>Un grupo íntimo donde podemos:</p>
+                <ul style="margin: 10px 0; padding-left: 20px;">
+                    <li>Explorar temas de fe de manera auténtica</li>
+                    <li>Compartir experiencias y testimonios</li>
+                    <li>Orar unos por otros</li>
+                    <li>Crecer en comunidad</li>
+                    <li>Divertirnos juntos</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h2><span class="icon">👥</span>¿Para quién?</h2>
+                <p><strong>Jóvenes de 18-24 años</strong> que buscan:</p>
+                <ul style="margin: 10px 0; padding-left: 20px;">
+                    <li>Conexión auténtica</li>
+                    <li>Crecimiento espiritual</li>
+                    <li>Amistad genuina</li>
+                    <li>Un ambiente relajado y sin presión</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h2><span class="icon">📚</span>Contenido</h2>
+                <p>Las reflexiones son preparadas por la iglesia y adaptadas para crear conversaciones reales sobre temas que nos importan como jóvenes.</p>
+                <p style="margin-top: 10px;"><em>No es una clase formal, es una conversación entre amigos.</em></p>
+            </div>
+
+            <div class="info-card">
+                <h2><span class="icon">🏠</span>Ambiente</h2>
+                <p>Casa familiar, ambiente relajado, sin formalidades. Ven como te sientes cómodo.</p>
+                <p style="margin-top: 10px;"><strong>La idea es que se sienta natural y auténtico.</strong></p>
+            </div>
+        </div>
+
+        <div class="info-card" style="text-align: center; background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+            <h2>¿Tienes preguntas?</h2>
+            <p>Pregúntame lo que sea. La idea es que te sientas cómodo desde el primer día.</p>
+            <p style="margin-top: 15px; font-size: 1.1em;"><strong>¡Nos vemos el jueves! 🙌</strong></p>
+        </div>
+    </div>
+
+    <script>
+        // Agregar un poco de interactividad
+        document.querySelectorAll('.schedule-item').forEach(item => {
+            item.addEventListener('click', function() {
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = 'translateX(5px)';
+                }, 100);
+            });
+        });
+
+        // Efecto de entrada suave
+        window.addEventListener('load', function() {
+            const cards = document.querySelectorAll('.info-card, .schedule');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+</html>
